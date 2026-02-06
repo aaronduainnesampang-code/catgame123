@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Do you want to play with me?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background">
+    <div class="clouds"></div>
+    <div class="sparkles"></div>
+  </div>
+
+  <div class="container" id="quiz">
+    <h1 id="question">Do you want to play with me?</h1>
+    <p class="subtitle" id="subtitle">It’ll be fun… I promise</p>
+
+    <div class="buttons" id="buttons">
+      <button class="btn yes" id="yesBtn">Yes</button>
+      <button class="btn no" id="noBtn">No</button>
+    </div>
+
+    <!-- Cute cat video (muted) -->
+    <div class="cat-video" id="catVideoContainer">
+      <video id="catVideo" src="cute-cat.mp4" autoplay loop muted playsinline></video>
+    </div>
+  </div>
+
+  <!-- Jumpscare Video Overlay -->
+  <div class="jumpscare-overlay" id="jumpscare">
+    <video id="scareVideo" src="jumpscare-video01.mp4" playsinline></video>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
